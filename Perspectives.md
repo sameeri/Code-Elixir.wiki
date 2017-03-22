@@ -5,14 +5,18 @@ Based on who you are, allows you to choose a path of learning. Not all beginners
 
 ### Programming Beginner
 
-You are new to programming. Nothing about a programming language makes sense to you. 
-You have heard about Elixir from a friend or found out that it is new and exciting and you are all set to take on the world with your learning and 
+You are new to programming. 
+
+#### Assumptions
+
+Nothing about a programming language makes sense to you. 
+You have heard about Elixir from a friend or found out that it is new and exciting and you are all set to take on the world with your learning and build great stuff.
 
 ### Programming (Intermediate/Expert) - Elixir Beginner
 
 You are trying out Elixir as a new programming language to add it to your toolbelt. 
 
-Assumptions:
+#### Assumptions:
 
 You are an intermediate, experienced/expert programmer and have programmed in at least one of these languages.
 
@@ -48,3 +52,8 @@ It creates a map of related things and the map usually facilitates quick learnin
 I shall try to build on perspectives and create learning paths to both these kinds of language learners.
 
 Since Elixir is relatively new & the resources are limited, it is essential for such community work so that everyone can learn, enjoy, and build things. Together. Or for themselves.
+
+I started learning Elixir and i shall build upon this learning to teach people.
+
+Love,
+Sameeri
