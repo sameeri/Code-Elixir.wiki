@@ -1,7 +1,7 @@
 Saibaba Vinayakaya Namaha! Saraswati devi
 -------------------------------------------
 
-It is easy to start out afresh on something new and give up learning too soon. This happens mostly because you can't lay your hands on good resources. What is the world doing? How can we always monitor the new world we have entered into? Its quite a challenge. To ease this, an approach is needed.
+It is easy to start out afresh on something new and give up learning too soon. Especially with something that is new. This happens mostly because you can't lay your hands on good resources. What is the world doing? How can we always monitor the new world we have entered into? Its quite a challenge. To ease this, an approach is needed. So much of what we do as developers is social. As i step into the realm of Elixir, i am continuously thinking - "What's the best way to go about it" 
 
 ### Articles
 
