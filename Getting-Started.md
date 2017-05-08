@@ -114,5 +114,14 @@ Beautiful.
 ### <3 interactive interaction
 
 Whenever, a programming language development environment provides a tool to quickly interact and type stuff out, it makes
-me happy. I do not have to real code. I am just playing around here.
+me happy. 
 
+This is like ruby's irb.
+Or Node's REPL.
+
+I do not have to real code. I am just playing around here.
+
+
+### Observations
+
+I spend a little time reading out all that text the h() command blurted out.
