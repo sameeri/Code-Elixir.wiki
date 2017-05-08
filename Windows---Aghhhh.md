@@ -4,9 +4,11 @@ I have been a Windows user. Have been happy enough. Until now.
 
 #### The tab completion
 
-The docs say 
+The elixir docs say:
 
 `Put the module name followed by a . and then press tab. You will see a list of all functions`.
+
+[find reference text]
 
 This simply does not work in Windows. I used `cmd`, `MINGW32 bash`.
 
