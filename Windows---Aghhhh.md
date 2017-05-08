@@ -62,4 +62,8 @@ iex> String.__info__(:functions)
  starts_with?: 2, strip: 1, ...]
 ```
 
+Pretty cool. I am glad the tab inside windows did not work.
+
+Any day, i will depend on a language's own constructs than a tool like the `cmd`.
+
 
