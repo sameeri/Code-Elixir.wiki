@@ -67,3 +67,20 @@ Pretty cool. I am glad the tab inside windows did not work.
 Any day, i will depend on a language's own constructs than a tool like the `cmd`.
 
 
+### Where is my break menu?
+
+I have used to fire `iex` up using various ways.
+
+Also tried using the `--werl` switch.
+
+But `Ctrl+c` just quits.
+
+Never shows me the break menu.
+
+I don't know why.
+
+But that is rather irritating.
+
+Because, the break menu promises a lot of interesting information and i cant see it.
+
+That makes me unhappy.
