@@ -125,3 +125,12 @@ I do not have to real code. I am just playing around here.
 ### Observations
 
 I spend a little time reading out all that text the h() command blurted out.
+
+* The documentation seems to be in `markdown` format. Very interesting.
+* The h() command i ran, prints documentation for the `IEx.Helpers` module.
+* It looks like the IEx.helpers module hosts a set of useful utility commands.
+* For instance to know more about the type of a particular value, i could use `i` as `i 42`.
+* I could have also used `h` simply instead of `h()`.
+* There are two versions of h. A plain h, that is denoted as `h/0` and one that takes in a parameter denoted as `h/1`.
+* So simply typing h gives me this page of information.
+* More specifically i could do `h(i)` or `h i`.
