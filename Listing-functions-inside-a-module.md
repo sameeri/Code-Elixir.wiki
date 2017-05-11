@@ -40,7 +40,7 @@ The docs say
 
 `Type out the module name, put a . and press [tab]`
 
-And it was not working for me early on.
+And it [was not working for me early on](Windows---Aghhhh).
 
 But inside `werl`, everything works.
 
