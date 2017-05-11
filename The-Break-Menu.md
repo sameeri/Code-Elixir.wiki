@@ -1005,3 +1005,18 @@ I don't know how to read it or process it. For now.
 
 But, looking at it, is interesting.
 
+### The break menu - An implementation of the Erlang emulator
+
+The break menu and the behavior associated with it has nothing to do with Elixir and iex.
+
+I mean, it has. But, in an indirect way.
+
+Elixir is just using the Erlang Emulator.
+
+It looks like when we run iex it loads the `Elixir` modules in to the Erlang emulator.
+
+This is great because it is not doing anything new.
+
+Just use the existing systems in place.
+
+Awesome.
