@@ -34,6 +34,8 @@ iex(2)> String.length "Sameeri Pavan Kumar Marryboyina"
 
 Okay that makes sense. I have three spaces inside my name.
 
+### Functions inside the String module
+
 I wanted to find what else i could do with Strings.
 
 The docs say 
