@@ -83,6 +83,4 @@ iex(5)> String.capitalize "sameeri pavan"
 
 ```
 
-Nice. 
-
 We can, as we need try out the different functions. Yay!
