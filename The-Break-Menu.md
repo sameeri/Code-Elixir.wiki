@@ -1013,7 +1013,7 @@ I mean, it has. But, in an indirect way.
 
 Elixir is just using the Erlang Emulator.
 
-It looks like when we run iex it loads the `Elixir` modules in to the Erlang emulator.
+It looks like when we run iex it loads the `Elixir` modules in to the [Erlang emulator](http://erlang.org/doc/man/erl.html).
 
 This is great because it is not doing anything new.
 
