@@ -205,7 +205,7 @@ Neato!
 
 At least that made me happy.
 
-``` werl man - Aha!
+### werl man pages - Aha!
 
 Then i said, may be we need to read the docs.
 http://erlang.org/doc/man/werl.html
