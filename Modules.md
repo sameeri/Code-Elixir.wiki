@@ -43,13 +43,17 @@ Code execution happens in the context of an object.
 
 Let us take JavaScript. The primary construct is the `function`. You can create functions, invoke them, create types out of them using them as constructor functions, and so on. As the world poured in thoughts, the language is evolving.
 
+### Elixir code constructs
+
 The constructs that elixir provides us are `Modules` and `functions`.
+
+Awesome. Lets go and write code then.
 
 ### Can we define functions randomly?
 
 What does that question even mean? 
 
-Well, can i just go and type a function and invoke it?
+Well, can i just go and define a function and invoke it?
 
 Like, elixir is supposed to be functional. Right?
 
@@ -99,4 +103,80 @@ Great!
 
 Let us go ahead and create a module.
 
+```sh
+iex(1)> defmodule MathFun do
+...(1)> def sum(a,b) do     
+...(1)> a + b               
+...(1)> end                 
+...(1)> end
+{:module, MathFun,
+ <<70, 79, 82, 49, 0, 0, 4, 180, 66, 69, 65, 77, 69, 120, 68, 99, 0, 0, 0, 157,
+   131, 104, 2, 100, 0, 14, 101, 108, 105, 120, 105, 114, 95, 100, 111, 99, 115,
+   95, 118, 49, 108, 0, 0, 0, 4, 104, 2, ...>>, {:sum, 2}}
+
+```
+
+Cool. It didn't crash. 
+
+I half expected that i typed in bad code.
+
+### Invoking functions
+
+But, i think we should make mistakes. No worries.
+
+For example, i wanted to invoke my function `sum` inside the `MathFun` module.
+
+Elixir follows the `.` notations. So anyone who has experience with other programming languages should immediately co-relate to this. And easily remember.
+
+```sh
+iex(2)> MathFun.sum 
+** (UndefinedFunctionError) function MathFun.sum/0 is undefined or private. Did you mean one of:
+
+      * sum/2
+
+    MathFun.sum()
+
+```
+In a bit of excitement, i had forgotten my values.
+
+To work in every new environment, it takes time for me.
+
+Muh eyes, hands, brain everything has to align.
+
+I know this. This is a personality trait.
+
+But i think by making mistakes, i learn.
+
+And i am okay with that.
+
+```sh
+iex(3)> MathFun.sum 2, 3
+5
+iex(4)> MathFun.sum(11, -9)
+2
+```
+
+Awesome.
+
+My module and the function inside it are all working.
+
+I can invoke the functions in two ways.
+
+With parentheses `()` and without. 
+
+And that reminds me of Ruby. 
+
+And it should, anyway.
+
+### Elixir - Influenced by Ruby's productivity
+
+Developer `Productivity` is key for Jose Valim and being a core contributor of Rails, he has carefully thought of how code in Elixir should look like and feel like.
+
+And the `def .. end`, `defmodule .. end` should look very familiar for rubyists.
+
+And of course, before elixirconf was a thing, elixir was introduced to the ruby community.
+
+Usually i write a test for that, but this is the shell. 
+
+And i don't write tests for code i type in shells.
 
