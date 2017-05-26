@@ -20,3 +20,34 @@ It is easy to start out afresh on something new and give up learning too soon. E
 [https://www.quora.com/topic/Elixir-programming-language](https://www.quora.com/topic/Elixir-programming-language)
 [http://stackoverflow.com/questions/tagged/elixir](http://stackoverflow.com/questions/tagged/elixir)
 
+
+### Books
+
+
+### Casts, and Videos
+
+https://vimeo.com/channels/elixir
+
+https://devfreecasts.github.io/elixir/
+
+https://excasts.com/episodes
+
+https://www.learnelixir.tv/episodes
+
+https://elixircasts.io/
+
+http://elixirsips.com/episodes.html
+
+https://bigmachine.io/products/take-off-with-elixir/
+
+https://www.udemy.com/elixir-for-beginners/
+
+https://www.udemy.com/the-complete-elixir-and-phoenix-bootcamp-and-tutorial/
+
+https://www.udemy.com/elixir-scalable-and-efficient-application-development
+
+https://www.pluralsight.com/courses/elixir-getting-started
+
+https://www.pluralsight.com/courses/meet-elixir
+
+https://www.pluralsight.com/courses/phoenix-getting-started
