@@ -51,6 +51,8 @@ It creates a map of related things and the map usually facilitates quick learnin
 
 I shall try to build on perspectives and create learning paths to both these kinds of language learners.
 
+This probably will be a mapping inside my head for sometime until i completely understand it myself.
+
 Since Elixir is relatively new & the resources are limited, it is essential for such community work so that everyone can learn, enjoy, and build things. Together. Or for themselves.
 
 I started learning Elixir and i shall build upon this learning to teach people.
